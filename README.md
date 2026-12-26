@@ -1,4 +1,7 @@
-# Erdős #929 — exact S(k) extended to k <= 99 (finite partial)
+# Erdős #929 — exact S(k) to k <= 99 (confirmation; see correction) (finite partial)
+
+> **Correction / citation update (2026-12-26).** The Jacobsthal function in OEIS A048670 determines S(k) beyond k=99 by the same reduction (submission f3zvm5). Any wording below presenting the S(k) values/range as new ground beyond that reduction is withdrawn; cite A048670 accordingly. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
 
 **Status: PARTIAL, finite computation only. Problem #929 remains open; no prize claim.**
 
@@ -13,7 +16,7 @@ h(r) = 2*omega(r)+2 where omega(r) is the longest interval [1,m] coverable by
 one nonzero residue class modulo each odd prime 3..p_r, and certified exact
 S(k) for k <= 73 (p_r <= 41).
 
-## New finite result
+## Finite result (confirmation; see correction above)
 
 Exhaustive canonical branching (branch on the prime covering the first
 uncovered position; position 0 normalised uncovered — the report's own
